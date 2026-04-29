@@ -149,25 +149,22 @@
         <h2 class="heading">Your name, written beautifully</h2>
 
         <div class="card-container">
-            <div class="card" data-sound="जे">
+            <div class="card">
                 <span class="number">01</span>
-                <span class="type">Sound</span>
                 <h1 class="np-title">जे</h1>
                 <h4 class="eng-title">Je</h4>
                 <p class="part">Part 1 of Jennifer</p>
             </div>
 
-            <div class="card" data-sound="नि">
+            <div class="card">
                 <span class="number">02</span>
-                <span class="type">Sound</span>
                 <h1 class="np-title">नि</h1>
                 <h4 class="eng-title">Ni</h4>
                 <p class="part">Part 2 of Jennifer</p>
             </div>
 
-            <div class="card" data-sound="फर">
+            <div class="card">
                 <span class="number">03</span>
-                <span class="type">Sound</span>
                 <h1 class="np-title">फर</h1>
                 <h4 class="eng-title">Fer</h4>
                 <p class="part">Part 3 of Jennifer</p>
@@ -177,20 +174,5 @@
         <div class="final-name">जेनिफर</div>
         <p class="message">Your name, written in a language close to my heart. <span class="maya">माया ❤️</span></p>
     </div>
-    <script>
-        const cards = document.querySelectorAll(".card");
-
-        cards.forEach(card => {
-            card.addEventListener("click", () => {
-                const sound = card.getAttribute("data-sound");
-
-                const speech = new SpeechSynthesisUtterance(sound);
-                speech.lang = "hi-IN"; 
-                speech.rate = 0.75;
-
-                window.speechSynthesis.speak(speech);
-            });
-        });
-    </script>
 </body>
 </html>
